@@ -1,3 +1,6 @@
+Nama : Shandy Shulton Shihab
+NIM  : 2702362320
+
 Project: EduFun
 Laravel: 11.x
 Database: MySQL
